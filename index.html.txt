@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S & M Perfect Plumbing | Professional Plumbing Services</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+        
+        body {
+            background: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header */
+        header {
+            background: #0A2463;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+        
+        .logo {
+            font-size: 32px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        .logo span {
+            color: #3E92CC;
+        }
+        
+        .tagline {
+            font-size: 18px;
+            color: #FF6B35;
+            font-weight: bold;
+        }
+        
+        /* Emergency Banner */
+        .emergency-banner {
+            background: #FF6B35;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            font-weight: bold;
+            font-size: 18px;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(10, 36, 99, 0.9), rgba(10, 36, 99, 0.9)), url('https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+        
+        .hero h1 {
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+        
+        .hero p {
+            font-size: 20px;
+            max-width: 800px;
+            margin: 0 auto 30px;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: #FF6B35;
+            color: white;
+            padding: 15px 30px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 18px;
+            margin: 10px;
+            transition: all 0.3s;
+        }
+        
+        .cta-button:hover {
+            background: #e55a2b;
+            transform: translateY(-2px);
+        }
+        
+        /* Services */
+        .services {
+            padding: 60px 20px;
+            background: white;
+        }
+        
+        .section-title {
+            text-align: center;
+            color: #0A2463;
+            margin-bottom: 40px;
+            font-size: 32px;
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .service-card {
+            background: #f8f9fa;
+            padding: 30px;
+            border-radius: 10px;
+            border-left: 5px solid #3E92CC;
+            transition: all 0.3s;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        
+        .service-card h3 {
+            color: #0A2463;
+            margin-bottom: 15px;
+            font-size: 22px;
+        }
+        
+        /* About */
+        .about {
+            padding: 60px 20px;
+            background: #f0f5ff;
+        }
+        
+        .about-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        
+        /* Contact */
+        .contact {
+            background: #0A2463;
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+        
+        .phone {
+            font-size: 36px;
+            font-weight: bold;
+            color: #FF6B35;
+            margin: 20px 0;
+        }
+        
+        .contact-info {
+            margin-top: 30px;
+        }
+        
+        /* Footer */
+        footer {
+            background: #1a1a2e;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 28px; }
+            .hero p { font-size: 18px; }
+            .phone { font-size: 24px; }
+            .logo { font-size: 24px; }
+        }
+        
+        @media (max-width: 480px) {
+            .hero { padding: 60px 20px; }
+            .cta-button { display: block; margin: 10px 0; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="logo">S & M <span>PERFECT PLUMBING</span></div>
+            <div class="tagline">Perfection on the First Call</div>
+        </div>
+    </header>
+
+    <!-- Emergency Banner -->
+    <div class="emergency-banner">
+        🚨 24/7 EMERGENCY SERVICE: 081 610 8258 🚨
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Professional Plumbing Services in Krugersdorp</h1>
+            <p>Emergency repairs, installations, and maintenance with guaranteed quality workmanship. Serving the West Rand area since 2018.</p>
+            <a href="tel:0816108258" class="cta-button">Call Now: 081 610 8258</a>
+            <a href="#contact" class="cta-button" style="background: transparent; border: 2px solid white;">Get Free Quote</a>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>Emergency Plumbing</h3>
+                    <p>24/7 emergency response for burst pipes, blocked drains, and urgent plumbing issues. We arrive within 60 minutes.</p>
+                    <ul style="margin-top: 15px; padding-left: 20px;">
+                        <li>Burst pipe repairs</li>
+                        <li>Blocked drains & toilets</li>
+                        <li>Water leak detection</li>
+                        <li>Geyser emergencies</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <h3>Geyser Services</h3>
+                    <p>Professional installation, repair, and maintenance of all geyser types with COC certification included.</p>
+                    <ul style="margin-top: 15px; padding-left: 20px;">
+                        <li>Geyser installation & replacement</li>
+                        <li>Element & thermostat repairs</li>
+                        <li>Pressure valve replacements</li>
+                        <li>Annual maintenance plans</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <h3>Drain & Pipe Services</h3>
+                    <p>Complete drain cleaning and pipe repairs for homes and businesses in Krugersdorp.</p>
+                    <ul style="margin-top: 15px; padding-left: 20px;">
+                        <li>Drain unblocking & jetting</li>
+                        <li>Pipe repairs & replacements</li>
+                        <li>Bathroom & kitchen plumbing</li>
+                        <li>Water pressure solutions</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about">
+        <div class="container">
+            <div class="about-content">
+                <h2 class="section-title">About S & M Perfect Plumbing</h2>
+                <p>Founded in 2018, we have built our reputation on quality workmanship, reliability, and customer satisfaction in Krugersdorp and the surrounding West Rand area.</p>
+                <p>Our team of PIRB-licensed plumbers is committed to "perfection on the first call" - getting the job done right the first time, every time.</p>
+                <p style="margin-top: 20px;"><strong>Licensed & Insured:</strong> All our plumbers are PIRB certified, and we carry R5 million in public liability insurance for your peace of mind.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us Today</h2>
+            <div class="phone">081 610 8258</div>
+            <p>24/7 Emergency Service | Licensed & Insured | Satisfaction Guaranteed</p>
+            
+            <div class="contact-info">
+                <p><strong>Address:</strong> 123 Diamond Avenue, Krugersdorp West, 1739</p>
+                <p><strong>Email:</strong> service@smperfectplumbing.co.za</p>
+                <p><strong>Office Hours:</strong> Mon-Fri 7:30 AM - 5:00 PM</p>
+                <p><strong>Service Areas:</strong> Krugersdorp, Randfontein, Roodepoort, Kagiso, West Rand</p>
+            </div>
+            
+            <a href="tel:0816108258" class="cta-button" style="margin-top: 30px;">Call for Immediate Assistance</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>S & M Perfect Plumbing &copy; 2024</p>
+            <p style="margin-top: 10px;">PIRB Licensed | Fully Insured | 12-Month Labor Guarantee</p>
+            <p style="margin-top: 20px; font-size: 14px; color: #aaa;">
+                This is a demo website for S & M Perfect Plumbing. All business details are for demonstration purposes.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Simple script for mobile optimization
+        document.addEventListener('DOMContentLoaded', function() {
+            // Make all phone numbers clickable
+            const phoneElements = document.querySelectorAll('.phone, .cta-button, .emergency-banner');
+            phoneElements.forEach(function(element) {
+                if (element.textContent.includes('081')) {
+                    element.addEventListener('click', function() {
+                        window.location.href = 'tel:0816108258';
+                    });
+                }
+            });
+            
+            // Smooth scroll for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
